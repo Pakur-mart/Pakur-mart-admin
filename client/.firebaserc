@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "pakur-mart"
-  }
+  },
+  "targets": {
+    "pakur-mart": {
+      "hosting": {
+        "pakur-mart-admin": [
+          "pakur-mart-admin"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
